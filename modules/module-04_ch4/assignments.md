@@ -130,7 +130,7 @@ Create `resource_manager.cpp` implementing:
 - Memory usage tracking and reporting
 
 **Memory Safety Demonstrations:**
-3. Create scenarios showing:
+3. Create scenarios showing: 
 
 - What happens without proper cleanup (controlled leaks)
 - Automatic cleanup with RAII
